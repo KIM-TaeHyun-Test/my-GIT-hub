@@ -1,7 +1,7 @@
 name: CI/CD Pipeline
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "master" ]
 jobs:
   build-and-deploy:
     runs-on: self-hosted   # 사내 우분투 22.04 Runner 사용
